@@ -1,9 +1,12 @@
-# Get users: [Documentation](https://learn.microsoft.com/en-us/graph/api/user-list?view=graph-rest-1.0&tabs=http)
-   > Retrieves all the users.
-    ```php
-    $graph = MicrosoftGraph::users()->get();
-    dd($graph);
-    ```
+- Get users: [Documentation](https://learn.microsoft.com/en-us/graph/api/user-list?view=graph-rest-1.0&tabs=http)
+  Retrieves all the users.
+    
+```php
+use PrasadChinwal\MicrosoftGraph\Facades\MicrosoftGraph;
+
+$graph = MicrosoftGraph::users()->get();
+dd($graph);
+```
 <details>
   <summary>Response</summary>
 
@@ -29,13 +32,13 @@
 </details>
 
 
-2. Get user from ID: [Documentation](https://learn.microsoft.com/en-us/graph/api/user-get?view=graph-rest-1.0&tabs=http)
-   > Retrieves a user from principalName.
-    ```php
-    $graph = MicrosoftGraph::users()
-   ->find('abc@user.com');
-    dd($graph);
-    ```
+- Get user from ID: [Documentation](https://learn.microsoft.com/en-us/graph/api/user-get?view=graph-rest-1.0&tabs=http)
+  Retrieves a user from principalName.
+    
+```php
+$graph = MicrosoftGraph::users()->find('abc@user.com');
+dd($graph);
+```
 <details>
   <summary>Response</summary>
 
