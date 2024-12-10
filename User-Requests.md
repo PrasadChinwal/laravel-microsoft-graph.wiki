@@ -60,3 +60,17 @@ dd($graph);
 }
   ```
 </details>
+
+- Update user [Documentation](https://learn.microsoft.com/en-us/graph/api/user-update?view=graph-rest-1.0&tabs=http)
+
+```php
+use PrasadChinwal\MicrosoftGraph\Builder\User\User;
+
+$user = new User();
+$user->usageLocation = 'US';
+$response = MicrosoftGraph::users()->update('XXXXX@XXXX.XXX.XXXX', $user);
+
+dd($response);
+```
+
+> Returns `true` or `false`.
